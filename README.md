@@ -1,3 +1,7 @@
+This project is dead, not useful anymore with AI.  
+See farewell note: https://world.hey.com/cdecatheu/javelit-diary-04-what-happened-to-javelit-killed-by-ai-7e59eca7
+
+
 # Javelit <span style="transform: scale(-1,1); display:inline-block;">🚡</span>
 
 Welcome! 
